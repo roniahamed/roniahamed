@@ -1,371 +1,83 @@
-<!-- HEADER WAVE ANIMATION -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2937,50:334155,100:475569&height=200&section=header&text=Roni%20Ahamed&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Backend%20Engineer%20%7C%20Django%20%7C%20DRF%20%7C%20PostgreSQL&descAlignY=58&descAlign=50&descSize=18" alt="Header Wave" />
-
-<!-- TYPING ANIMATION -->
-<div align="center">
-
-<a href="https://www.roniahamed.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+production-grade+Django+backends;REST+APIs+%7C+WebSockets+%7C+Celery+%7C+Docker;From+DB+schema+to+Linux+VPS+deployment;Open+to+Full-time+%26+Freelance" alt="Typing SVG" />
-</a>
-
-<br/><br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-roniahamed.com-7C3AED?style=for-the-badge)](https://www.roniahamed.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roniahamed/)
-[![Email](https://img.shields.io/badge/Email-Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mdroniahamed56@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-View%20PDF-4CAF50?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/13mfvHVx5nF_6z09_zrfa9XeJEAtqeYu7/view?usp=sharing)
-[![Book a Call](https://img.shields.io/badge/Book%2015min%20Call-Schedule-23B063?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://tidycal.com/roniahamed/15-minute-meeting)
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=roniahamed&color=7C3AED&style=flat-square&label=Profile+Views)
-![GitHub followers](https://img.shields.io/github/followers/roniahamed?color=7C3AED&style=flat-square&label=Followers)
-
-</div>
-
----
-
-## About Me
-
-
-<table width="100%">
-  <tr>
-    <td valign="top">
-
-```console
-roni@backend-dev:~$ whoami
-MD Roni Ahamed
-Python Backend Engineer
-```
-
-```console
-roni@backend-dev:~$ cat backend_focus.txt
-Django, Django REST Framework, PostgreSQL
-Redis, Celery, WebSockets, OAuth2, JWT
-```
-
-```console
-roni@backend-dev:~$ cat deployment_stack.txt
-Docker, Nginx, Gunicorn, Linux VPS,AWS
-Google Calendar API,Google Maps API
-```
-
-<p>
-Backend developer focused on <strong>production-grade APIs</strong>,
-<strong>real-time systems</strong>, and <strong>reliable deployment</strong>.
-I work on backend problems that directly affect delivery quality:
-query performance, async workflows, role-based access,
-third-party integrations, and systems that stay maintainable in production.
+<p align="center">
+  <img src="header.svg" alt="Roni Ahamed, Python backend engineer and product builder" width="100%">
 </p>
+
+<p align="center">
+  <a href="https://www.roniahamed.com"><img src="https://img.shields.io/badge/Portfolio-1f5144?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/roniahamed/"><img src="https://img.shields.io/badge/LinkedIn-1f5144?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:mdroniahamed56@gmail.com"><img src="https://img.shields.io/badge/Email-1f5144?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://drive.google.com/file/d/13mfvHVx5nF_6z09_zrfa9XeJEAtqeYu7/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-1f5144?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"></a>
+  <a href="https://tidycal.com/roniahamed/15-minute-meeting"><img src="https://img.shields.io/badge/Book%20a%20call-2ea46f?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book a 15 minute call"></a>
+</p>
+
+I'm a backend engineer from Bangladesh. I design databases, build APIs with Django and run them on Linux servers. At [SoftNove](https://softnove.com) I also take products all the way: the API, the web app, the Android app and the release.
+
+**Open to full-time roles and freelance projects.**
+
+## What I'm building
 
 <table>
   <tr>
-    <td>
-      <img src="https://img.shields.io/badge/Building-7C3AED?style=flat-square" />
+    <td width="50%" valign="top">
+      <a href="https://boimix.com"><img src="https://boimix.com/brand/boimix-og.png" alt="BoiMix, with its Android app on a phone beside a stack of books" width="100%"></a>
+      <h3><a href="https://boimix.com">BoiMix</a></h3>
+      <p>A marketplace for new and used books in Bangladesh, with online payment, courier delivery and chat. Live on the web and on <a href="https://play.google.com/store/apps/details?id=com.boimix.app">Google Play</a>.</p>
+      <p><sub>Django · PostGIS · Celery · Elasticsearch · Next.js · React Native</sub></p>
     </td>
-    <td>SaaS and booking platforms with Django</td>
-  </tr>
-
-  <tr>
-    <td>
-      <img src="https://img.shields.io/badge/Strength-0A66C2?style=flat-square" />
-    </td>
-    <td>System design, async architecture, deployment</td>
-  </tr>
-
-  <tr>
-    <td>
-      <img src="https://img.shields.io/badge/Core-23B063?style=flat-square" />
-    </td>
-    <td>Django, DRF, PostgreSQL, WebSockets, Celery, Docker</td>
-  </tr>
-
-  <tr>
-    <td>
-      <img src="https://img.shields.io/badge/Track%20Record-D14836?style=flat-square" />
-    </td>
-    <td>Trained 180+ students before moving full-time into backend engineering</td>
-  </tr>
-</table>
-
-</td>
-</tr>
-</table>
----
-
-## Tech Stack
-
-<table width="100%">
-  <tr>
-    <td width="33%" valign="top">
-      <strong>Languages</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" />
-    </td>
-    <td width="33%" valign="top">
-      <strong>Backend and Frameworks</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
-      <img src="https://img.shields.io/badge/DRF-ff1709?style=flat-square&logo=django&logoColor=white" alt="DRF" />
-      <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery" />
-      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-      <img src="https://img.shields.io/badge/WebSocket-0A66C2?style=flat-square&logo=socket.io&logoColor=white" alt="WebSocket" />
-      <img src="https://img.shields.io/badge/JWT-7C3AED?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-      <img src="https://img.shields.io/badge/OAuth2-4F46E5?style=flat-square&logo=auth0&logoColor=white" alt="OAuth2" />
-    </td>
-    <td width="33%" valign="top">
-      <strong>Databases</strong><br/><br/>
-      <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+    <td width="50%" valign="top">
+      <a href="https://sumtiko.softnove.com"><img src="https://sumtiko.softnove.com/preview-desktop.jpg" alt="Sumtiko dashboard with cash flow, accounts and bills" width="100%"></a>
+      <h3><a href="https://sumtiko.softnove.com">Sumtiko</a></h3>
+      <p>Free money tracking for people, families and small businesses. Works offline, in Bangla and English. Comes with a <a href="https://github.com/roniahamed/sumtiko-quick-add">Chrome extension</a>.</p>
+      <p><sub>JavaScript · Cloudflare Workers · D1 · PWA</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>DevOps and Cloud</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-      <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
-      <img src="https://img.shields.io/badge/Gunicorn-499848?style=flat-square" alt="Gunicorn" />
+      <a href="https://kotha.softnove.com"><img src="https://kotha.softnove.com/img/og.png" alt="Kotha: say it, and it's written" width="100%"></a>
+      <h3><a href="https://kotha.softnove.com">Kotha</a></h3>
+      <p>A free Chrome extension that puts a mic on every text box. It handles Bangla mixed with English, and the <a href="https://github.com/roniahamed/kotha-voice-to-text">code is on GitHub</a>.</p>
+      <p><sub>JavaScript · Chrome extension</sub></p>
     </td>
-    <td width="50%" colspan="2" valign="top">
-      <strong>Integrations</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
-      <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary" />
-      <img src="https://img.shields.io/badge/Google%20Calendar%20API-4285F4?style=flat-square&logo=googlecalendar&logoColor=white" alt="Google Calendar API" />
-      <img src="https://img.shields.io/badge/Google%20Maps%20API-34A853?style=flat-square&logo=googlemaps&logoColor=white" alt="Google Maps API" />
-      <img src="https://img.shields.io/badge/AWS%20SES-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS SES" />
+    <td width="50%" valign="top">
+      <a href="https://monotiko.softnove.com"><img src="https://monotiko.softnove.com/img/og.jpg" alt="Monotiko: one thing at a time, with a 25 minute focus timer" width="100%"></a>
+      <h3><a href="https://monotiko.softnove.com">Monotiko</a></h3>
+      <p>A focus timer, app blocker and phone lock for Android. Distracting apps stay closed while calls still come through. Coming soon.</p>
+      <p><sub>Kotlin · Jetpack Compose · Cloudflare Workers</sub></p>
     </td>
   </tr>
 </table>
 
----
-## Work Experience
+## Client work
 
-<div align="left">
+| Project | What I built | Stack |
+| --- | --- | --- |
+| [**Eastmond Villas**](https://www.eastmondvillas.com/)<br>Luxury villa rental and sales | Booking with conflict detection, Google Calendar and iCal sync, four user roles, background email | DRF, PostgreSQL, Redis, Celery, WebSocket |
+| [**ExtraHandenAI**](https://extrahanden.ai/)<br>AI assessment platform | Layered question bank with bulk upload, role-based access, queries tuned for 100,000+ records | DRF, PostgreSQL |
+| **CheckIn**<br>Patient queue for clinics | Live queue updates for staff, background processing, full API docs. Private deployment | DRF, PostgreSQL, WebSocket, Celery |
 
-### Backend Developer — JoinVentureAI
-`Aug 2025 – Present`
+## Tools I work with
 
-- Built and deployed scalable REST APIs using Django and DRF — full lifecycle from database design to production
-- Integrated Stripe payments, real-time WebSocket notifications, and Celery-based async processing
-- Deployed applications with Docker, Nginx, and Gunicorn on Linux VPS
-- Optimized database queries and improved production system performance
+| Area | Tools |
+| --- | --- |
+| **Backend** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Django REST Framework](https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white) ![WebSocket](https://img.shields.io/badge/WebSocket-1f5144?style=flat-square) |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=flat-square) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| **Web and mobile** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B7285?style=flat-square&logo=tailwindcss&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) |
+| **Servers** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) |
+| **Integrations** | Stripe, EPS, Pathao, Steadfast, Firebase, Google Calendar, Google Maps, AWS SES |
 
----
+## Experience
 
-### Python Trainer — Digicon Technologies PLC
-`Feb 2024 – Sep 2024`
+**Backend Developer, JoinVentureAI** · Aug 2025 to present<br>
+REST APIs from database design to production, with Stripe payments, live notifications and background jobs.
 
-- Trained **180+ students** in Python, OOP, and real-world project development
-- Designed complete training curriculum from scratch
-- Achieved **75%+ project completion rate**
-- Mentored students on backend development fundamentals and problem-solving
+**Python Trainer, Digicon Technologies PLC** · Feb to Sep 2024<br>
+Wrote the curriculum and taught Python to 180+ students. More than 75% finished their final project.
 
-</div>
-
----
-
-## Featured Projects
-
-<table width="100%">
-<tr>
-<td width="100%" valign="top">
-
-<h3>Eastmond Villas — Luxury Villa Rental Platform</h3>
-<a href="https://www.eastmondvillas.com/"><img src="https://img.shields.io/badge/Live-eastmondvillas.com-2ea44f?style=flat-square" alt="Live" /></a>
-<img src="https://img.shields.io/badge/Status-Production-brightgreen?style=flat-square" alt="Status" />
-<img src="https://img.shields.io/badge/Stack-DRF%20·%20PostgreSQL%20·%20Redis%20·%20Celery%20·%20WebSocket-7C3AED?style=flat-square" alt="Stack" />
-
-<p>A full-featured villa rental and sales backend with real-time booking, calendar sync, and role-based access.</p>
-
-<table width="100%">
-  <tr>
-    <th align="left">What I Built</th>
-    <th align="left">Impact</th>
-  </tr>
-  <tr>
-    <td>RBAC for Admin, Manager, Agent, Customer</td>
-    <td>Clean permission flow across all user types</td>
-  </tr>
-  <tr>
-    <td>iCal and Google Calendar sync</td>
-    <td>Zero double-booking conflicts</td>
-  </tr>
-  <tr>
-    <td>Async emails via Celery and AWS SES</td>
-    <td>Scalable delivery without blocking requests</td>
-  </tr>
-  <tr>
-    <td>Full booking flow with conflict detection</td>
-    <td>Faster, error-free property management</td>
-  </tr>
-</table>
-
-</td>
-</tr>
-<tr>
-<td width="100%" valign="top">
-
-<h3>CheckIn — Healthcare Patient Queue System</h3>
-<img src="https://img.shields.io/badge/Live-Private%20Deployment-0A66C2?style=flat-square" alt="Live" />
-<img src="https://img.shields.io/badge/Status-Internal%20Use-23B063?style=flat-square" alt="Status" />
-<img src="https://img.shields.io/badge/Stack-DRF%20·%20PostgreSQL%20·%20WebSocket%20·%20Celery-7C3AED?style=flat-square" alt="Stack" />
-
-<p>Real-time patient check-in and queue management system for clinics.</p>
-
-<table width="100%">
-  <tr>
-    <th align="left">What I Built</th>
-    <th align="left">Impact</th>
-  </tr>
-  <tr>
-    <td>Real-time queue updates via WebSocket</td>
-    <td>Clinic staff always see live status</td>
-  </tr>
-  <tr>
-    <td>Async workflow processing with Celery</td>
-    <td>Less manual work, fewer errors</td>
-  </tr>
-  <tr>
-    <td>Full API docs and Postman collection</td>
-    <td>Smooth team handover and easy testing</td>
-  </tr>
-</table>
-
-</td>
-</tr>
-<tr>
-<td width="100%" valign="top">
-
-<h3>ExtraHandenAI — AI Assessment Platform</h3>
-<a href="https://extrahanden.ai/"><img src="https://img.shields.io/badge/Live-extrahanden.ai-2ea44f?style=flat-square" alt="Live" /></a>
-<img src="https://img.shields.io/badge/Status-Production-brightgreen?style=flat-square" alt="Status" />
-<img src="https://img.shields.io/badge/Stack-DRF%20·%20PostgreSQL-7C3AED?style=flat-square" alt="Stack" />
-
-<p>Scalable quiz and assessment backend handling 100,000+ records with optimized queries.</p>
-
-<table width="100%">
-  <tr>
-    <th align="left">What I Built</th>
-    <th align="left">Impact</th>
-  </tr>
-  <tr>
-    <td>Hierarchical question bank and bulk upload</td>
-    <td>Easy large-scale content management</td>
-  </tr>
-  <tr>
-    <td>Query optimization with <code>select_related</code> and <code>prefetch_related</code></td>
-    <td>100k+ records handled efficiently</td>
-  </tr>
-  <tr>
-    <td>Token-based auth with role access</td>
-    <td>Secure assessment workflows</td>
-  </tr>
-</table>
-
-</td>
-</tr>
-</table>
+**Problem solving**<br>
+400+ problems solved on [LeetCode](https://leetcode.com/roniahamed/) and Codeforces. I also keep a [topic-by-topic DSA practice list in Bangla](https://github.com/roniahamed/Refresh-Your-DSA-and-Problem-Solving).
 
 ---
 
-## Open Source Contributions
-
-<div align="center">
-
-![Open Source](https://img.shields.io/badge/Open%20Source-Contributor-FF8A00?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
-<table>
-<tr>
-  <th>Repo</th>
-  <th>What it does</th>
-  <th>Stack</th>
-  <th>Stars</th>
-</tr>
-<tr>
-  <td><a href="https://github.com/roniahamed/Just-Save-Vid">Just-Save-Vid</a></td>
-  <td>Download HD videos from TikTok, YouTube, Facebook and Instagram without watermark</td>
-  <td>Python</td>
-  <td><img src="https://img.shields.io/github/stars/roniahamed/Just-Save-Vid?style=flat-square&color=A78BFA"/></td>
-</tr>
-<tr>
-  <td><a href="https://github.com/roniahamed/FitCore">FitCore</a></td>
-  <td>AI-powered fitness app with personalised meal plans and premium workout videos</td>
-  <td>Django · DRF</td>
-  <td><img src="https://img.shields.io/github/stars/roniahamed/FitCore?style=flat-square&color=A78BFA"/></td>
-</tr>
-<tr>
-  <td><a href="https://github.com/roniahamed/Furniture-Bazar">Furniture Bazar</a></td>
-  <td>Full e-commerce solution for furniture retailers with professional shopping experience</td>
-  <td>Django</td>
-  <td><img src="https://img.shields.io/github/stars/roniahamed/Furniture-Bazar?style=flat-square&color=A78BFA"/></td>
-</tr>
-</table>
-
----
-
-## Problem Solving
-
-<div align="center">
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-400%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/roniahamed/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-Active-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/)
-
-</div>
-
-Solved **400+ problems** across LeetCode and Codeforces — arrays, trees, graphs, DP, and greedy. This directly shapes how I design efficient database queries and backend logic.
-
----
-
-<!--
-## Blog & Articles
-
-> I write about backend engineering, Django patterns, and lessons learned from production.
-
-<table>
-<tr>
-  <td><img src="https://img.shields.io/badge/Article-7C3AED?style=flat-square" alt="Article" /></td>
-  <td><a href="https://www.roniahamed.com">How I built a real-time booking system with Django Channels and WebSocket</a></td>
-</tr>
-<tr>
-  <td><img src="https://img.shields.io/badge/Article-0A66C2?style=flat-square" alt="Article" /></td>
-  <td><a href="https://www.roniahamed.com">Optimizing Django queries for 100k+ records — select_related vs prefetch_related</a></td>
-</tr>
-<tr>
-  <td><img src="https://img.shields.io/badge/Article-23B063?style=flat-square" alt="Article" /></td>
-  <td><a href="https://www.roniahamed.com">Deploying Django on Linux VPS with Docker, Nginx and Gunicorn — full guide</a></td>
-</tr>
-<tr>
-  <td><img src="https://img.shields.io/badge/Article-D14836?style=flat-square" alt="Article" /></td>
-  <td><a href="https://www.roniahamed.com">Celery and Redis in Django — async tasks the right way</a></td>
-</tr>
-</table>
-
-➡️ **More on [roniahamed.com](https://www.roniahamed.com)**
--->
-
----
-
-## Let's Build Together
-
-<div align="center">
-
-*Building a SaaS, booking platform, or business tool? I take it from planning to production.*
-
-<br/>
-
-[![Book a Call](https://img.shields.io/badge/Book%20a%2015min%20Call-Schedule%20Now-23B063?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://tidycal.com/roniahamed/15-minute-meeting)
-[![Email](https://img.shields.io/badge/Email-mdroniahamed56@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mdroniahamed56@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roniahamed/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-roniahamed.com-7C3AED?style=for-the-badge)](https://www.roniahamed.com)
-
-</div>
-
-<!-- FOOTER WAVE -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:334155,50:475569,100:64748b&height=120&section=footer" alt="Footer Wave" />
+<p align="center">
+  Have a product or a backend in mind? <a href="https://tidycal.com/roniahamed/15-minute-meeting"><b>Book a 15 minute call</b></a> or <a href="mailto:mdroniahamed56@gmail.com"><b>send me an email</b></a>.
+</p>

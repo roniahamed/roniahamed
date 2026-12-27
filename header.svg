@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t">
+  <title id="t">Roni Ahamed, Python backend engineer and product builder</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f6f57"/><stop offset="1" stop-color="#12312e"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="url(#g)"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="64" y="138" font-size="72" font-weight="700" fill="#ffffff" letter-spacing="-2">Roni Ahamed</text>
+    <text x="66" y="192" font-size="30" font-weight="600" fill="#a7f0cd">Python backend engineer and product builder</text>
+    <text x="66" y="234" font-size="22" fill="#d5e8e0">Django APIs, real-time systems and the apps on top of them</text>
+  </g>
+  <g fill="none" stroke="#a7f0cd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M946 150h114M946 150l114-64M946 150l114 64" opacity=".55"/>
+    <rect x="882" y="118" width="64" height="64" rx="16" fill="#1b463f"/>
+    <path d="M906 140l-10 10 10 10M922 140l10 10-10 10"/>
+    <circle cx="1084" cy="86" r="24" fill="#1b463f"/>
+    <circle cx="1084" cy="150" r="24" fill="#1b463f"/>
+    <circle cx="1084" cy="214" r="24" fill="#1b463f"/>
+  </g>
+</svg>
