@@ -10,7 +10,7 @@
   <a href="https://tidycal.com/roniahamed/15-minute-meeting"><img src="https://img.shields.io/badge/Book%20a%20call-2ea46f?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book a 15 minute call"></a>
 </p>
 
-I'm a backend engineer from Bangladesh. I design databases, build APIs with Django and run them on Linux servers. At [SoftNove](https://softnove.com) I also take products all the way: the API, the web app, the Android app and the release.
+I'm a backend engineer from Bangladesh, working at [Ayisha Soft](https://www.ayishasoft.com). I design databases, build APIs with Django and run them on Linux servers. At [SoftNove](https://softnove.com) I also take products all the way: the API, the web app, the Android app and the release.
 
 **Open to full-time roles and freelance projects.**
 
@@ -67,7 +67,10 @@ I'm a backend engineer from Bangladesh. I design databases, build APIs with Djan
 
 ## Experience
 
-**Backend Developer, JoinVentureAI** · Aug 2025 to present<br>
+**Software Engineer, Ayisha Soft** · present<br>
+A Dhaka software company that builds ERP, CRM and automation systems for businesses.
+
+**Backend Developer, JoinVentureAI** · Aug 2025 to 2026<br>
 REST APIs from database design to production, with Stripe payments, live notifications and background jobs.
 
 **Python Trainer, Digicon Technologies PLC** · Feb to Sep 2024<br>
