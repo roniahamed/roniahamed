@@ -19,7 +19,7 @@ I'm a backend engineer from Bangladesh. I design databases, build APIs with Djan
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://boimix.com"><img src="https://boimix.com/brand/boimix-og.png" alt="BoiMix, with its Android app on a phone beside a stack of books" width="100%"></a>
+      <a href="https://boimix.com"><img src="boimix-cover.webp" alt="BoiMix: a small bookshop rising out of an open book, with books flying to the next reader" width="100%"></a>
       <h3><a href="https://boimix.com">BoiMix</a></h3>
       <p>A marketplace for new and used books in Bangladesh, with online payment, courier delivery and chat. Live on the web and on <a href="https://play.google.com/store/apps/details?id=com.boimix.app">Google Play</a>.</p>
       <p><sub>Django · PostGIS · Celery · Elasticsearch · Next.js · React Native</sub></p>
@@ -74,7 +74,7 @@ REST APIs from database design to production, with Stripe payments, live notific
 Wrote the curriculum and taught Python to 180+ students. More than 75% finished their final project.
 
 **Problem solving**<br>
-400+ problems solved on [LeetCode](https://leetcode.com/roniahamed/) and Codeforces. I also keep a [topic-by-topic DSA practice list in Bangla](https://github.com/roniahamed/Refresh-Your-DSA-and-Problem-Solving).
+400+ problems solved on [LeetCode](https://leetcode.com/roniahamed/) and [Codeforces](https://codeforces.com/profile/ronix_dev). I also keep a [topic-by-topic DSA practice list in Bangla](https://github.com/roniahamed/Refresh-Your-DSA-and-Problem-Solving).
 
 ---
 
