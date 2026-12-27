@@ -67,10 +67,10 @@ I'm a backend engineer from Bangladesh, working at [Ayisha Soft](https://www.ayi
 
 ## Experience
 
-**Software Engineer, Ayisha Soft** · present<br>
+**Software Engineer, Ayisha Soft** · Aug 2026 to present<br>
 A Dhaka software company that builds ERP, CRM and automation systems for businesses.
 
-**Backend Developer, JoinVentureAI** · Aug 2025 to 2026<br>
+**Backend Developer, JoinVentureAI** · Aug 2025 to Aug 2026<br>
 REST APIs from database design to production, with Stripe payments, live notifications and background jobs.
 
 **Python Trainer, Digicon Technologies PLC** · Feb to Sep 2024<br>
