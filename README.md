@@ -74,7 +74,7 @@ REST APIs from database design to production, with Stripe payments, live notific
 Wrote the curriculum and taught Python to 180+ students. More than 75% finished their final project.
 
 **Problem solving**<br>
-400+ problems solved on [LeetCode](https://leetcode.com/roniahamed/) and [Codeforces](https://codeforces.com/profile/ronix_dev). I also keep a [topic-by-topic DSA practice list in Bangla](https://github.com/roniahamed/Refresh-Your-DSA-and-Problem-Solving).
+400+ problems solved on [LeetCode](https://leetcode.com/roniahamed/) and Codeforces. I also keep a [topic-by-topic DSA practice list in Bangla](https://github.com/roniahamed/Refresh-Your-DSA-and-Problem-Solving).
 
 ---
 
