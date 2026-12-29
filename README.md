@@ -35,8 +35,8 @@ I'm a backend engineer from Bangladesh, working at [Ayisha Soft](https://www.ayi
     <td width="50%" valign="top">
       <a href="https://kotha.softnove.com"><img src="https://kotha.softnove.com/img/og.png" alt="Kotha: say it, and it's written" width="100%"></a>
       <h3><a href="https://kotha.softnove.com">Kotha</a></h3>
-      <p>A free Chrome extension that puts a mic on every text box. It handles Bangla mixed with English, and the <a href="https://github.com/roniahamed/kotha-voice-to-text">code is on GitHub</a>.</p>
-      <p><sub>JavaScript · Chrome extension</sub></p>
+      <p>Free voice typing in 39 languages, as a Chrome extension and an app for Mac, Windows and Linux. In Bangla it keeps almost 4,000 English words in English. The <a href="https://github.com/roniahamed/kotha-voice-to-text">code is on GitHub</a>.</p>
+      <p><sub>JavaScript · Chrome extension · Electron</sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://monotiko.softnove.com"><img src="https://monotiko.softnove.com/img/og.jpg" alt="Monotiko: one thing at a time, with a 25 minute focus timer" width="100%"></a>
