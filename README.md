@@ -41,7 +41,7 @@ I'm a backend engineer from Bangladesh, working at [Ayisha Soft](https://www.ayi
     <td width="50%" valign="top">
       <a href="https://monotiko.softnove.com"><img src="https://monotiko.softnove.com/img/og.jpg" alt="Monotiko: one thing at a time, with a 25 minute focus timer" width="100%"></a>
       <h3><a href="https://monotiko.softnove.com">Monotiko</a></h3>
-      <p>A focus timer, app blocker and phone lock for Android. Distracting apps stay closed while calls still come through. Coming soon.</p>
+      <p>A focus timer, app blocker and phone lock for Android. Distracting apps stay closed while calls still come through. <a href="https://monotiko.softnove.com/#download">Download it from the website</a>; coming soon to Google Play.</p>
       <p><sub>Kotlin · Jetpack Compose · Cloudflare Workers</sub></p>
     </td>
   </tr>
@@ -51,6 +51,7 @@ I'm a backend engineer from Bangladesh, working at [Ayisha Soft](https://www.ayi
 
 | Project | What I built | Stack |
 | --- | --- | --- |
+| [**Afrobeutic**](https://www.afrobeutic.com/)<br>Booking platform for Afro and textured hair | Joined in Sep 2026 and now run the backend: style feed with photos and videos, salon search by place, stylist time slots, one-time code sign-in, SMS and email updates | DRF, PostgreSQL, Redis, Celery, Twilio |
 | [**Eastmond Villas**](https://www.eastmondvillas.com/)<br>Luxury villa rental and sales | Booking with conflict detection, Google Calendar and iCal sync, four user roles, background email | DRF, PostgreSQL, Redis, Celery, WebSocket |
 | [**ExtraHandenAI**](https://extrahanden.ai/)<br>AI assessment platform | Layered question bank with bulk upload, role-based access, queries tuned for 100,000+ records | DRF, PostgreSQL |
 | **CheckIn**<br>Patient queue for clinics | Live queue updates for staff, background processing, full API docs. Private deployment | DRF, PostgreSQL, WebSocket, Celery |
