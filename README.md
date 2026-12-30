@@ -25,7 +25,7 @@ I'm a backend engineer from Bangladesh, working at [Ayisha Soft](https://www.ayi
       <p><sub>Django · PostGIS · Celery · Elasticsearch · Next.js · React Native</sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://sumtiko.softnove.com"><img src="https://sumtiko.softnove.com/preview-desktop.jpg" alt="Sumtiko dashboard with cash flow, accounts and bills" width="100%"></a>
+      <a href="https://sumtiko.softnove.com"><img src="sumtiko-cover.webp" alt="Sumtiko dashboard with cash flow, accounts and bills" width="100%"></a>
       <h3><a href="https://sumtiko.softnove.com">Sumtiko</a></h3>
       <p>Free money tracking for people, families and small businesses. Works offline, in Bangla and English. Comes with a <a href="https://github.com/roniahamed/sumtiko-quick-add">Chrome extension</a>.</p>
       <p><sub>JavaScript · Cloudflare Workers · D1 · PWA</sub></p>
@@ -33,13 +33,13 @@ I'm a backend engineer from Bangladesh, working at [Ayisha Soft](https://www.ayi
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kotha.softnove.com"><img src="https://kotha.softnove.com/img/og.png" alt="Kotha: say it, and it's written" width="100%"></a>
+      <a href="https://kotha.softnove.com"><img src="kotha-cover.webp" alt="Kotha: say it, and it's written" width="100%"></a>
       <h3><a href="https://kotha.softnove.com">Kotha</a></h3>
-      <p>Free voice typing in 39 languages, as a Chrome extension and an app for Mac, Windows and Linux. In Bangla it keeps almost 4,000 English words in English. The <a href="https://github.com/roniahamed/kotha-voice-to-text">code is on GitHub</a>.</p>
+      <p>Free voice typing in 39 languages, as a Chrome extension and an app for Mac, Windows and Linux. In Bangla it keeps almost 4,000 English words in English. <a href="https://github.com/roniahamed/kotha-voice-to-text/releases">Downloaded more than 150 times from GitHub</a>, and the <a href="https://github.com/roniahamed/kotha-voice-to-text">code is on GitHub</a>.</p>
       <p><sub>JavaScript · Chrome extension · Electron</sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://monotiko.softnove.com"><img src="https://monotiko.softnove.com/img/og.jpg" alt="Monotiko: one thing at a time, with a 25 minute focus timer" width="100%"></a>
+      <a href="https://monotiko.softnove.com"><img src="monotiko-cover.webp" alt="Monotiko: one thing at a time, with a 25 minute focus timer" width="100%"></a>
       <h3><a href="https://monotiko.softnove.com">Monotiko</a></h3>
       <p>A focus timer, app blocker and phone lock for Android. Distracting apps stay closed while calls still come through. <a href="https://monotiko.softnove.com/#download">Download it from the website</a>; coming soon to Google Play.</p>
       <p><sub>Kotlin · Jetpack Compose · Cloudflare Workers</sub></p>
