@@ -1,0 +1,27 @@
+name: Kotha downloads
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Count the downloads and write them in the README
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          # Only what a person downloads: the installers and the extension, not the files the app fetches to update itself.
+          count=$(gh api --paginate repos/roniahamed/kotha-voice-to-text/releases --jq '.[].assets[] | select(.name | test("\\.(dmg|exe|deb)$|^kotha\\.zip$")) | .download_count' | awk '{ n += $1 } END { print n + 0 }')
+          [ "$count" -gt 0 ]
+          sed -i -E "s/Downloaded [0-9,]+ times from GitHub/Downloaded $count times from GitHub/" README.md
+          grep -q "Downloaded $count times from GitHub" README.md
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Kotha downloads: $count"
+          git push
