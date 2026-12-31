@@ -52,6 +52,7 @@ I'm a backend engineer from Bangladesh, working at [Ayisha Soft](https://www.ayi
 | Project | What I built | Stack |
 | --- | --- | --- |
 | [**Afrobeutic**](https://www.afrobeutic.com/)<br>Booking platform for Afro and textured hair | Joined in Sep 2026 and now run the backend: style feed with photos and videos, salon search by place, stylist time slots, one-time code sign-in, SMS and email updates | DRF, PostgreSQL, Redis, Celery, Twilio |
+| [**Dawa Village**](https://www.roniahamed.com/project/dawa-village)<br>WhatsApp booking assistant for a villa in Uganda | AI assistant that checks rooms, books, changes and cancels on WhatsApp, with a dashboard for chats, calendar, rooms and income reports | DRF, PostgreSQL, Redis, Celery, WhatsApp Cloud API, React |
 | [**Eastmond Villas**](https://www.eastmondvillas.com/)<br>Luxury villa rental and sales | Booking with conflict detection, Google Calendar and iCal sync, four user roles, background email | DRF, PostgreSQL, Redis, Celery, WebSocket |
 | [**ExtraHandenAI**](https://extrahanden.ai/)<br>AI assessment platform | Layered question bank with bulk upload, role-based access, queries tuned for 100,000+ records | DRF, PostgreSQL |
 | **CheckIn**<br>Patient queue for clinics | Live queue updates for staff, background processing, full API docs. Private deployment | DRF, PostgreSQL, WebSocket, Celery |
