@@ -12,7 +12,7 @@
 
 I'm a backend engineer from Bangladesh, working at [Ayisha Soft](https://www.ayishasoft.com). I design databases, build APIs with Django and run them on Linux servers. At [SoftNove](https://softnove.com) I also take products all the way: the API, the web app, the Android app and the release.
 
-**Open to remote full-time roles and freelance projects.** Based in Dhaka (UTC+6).
+**Open to remote full-time roles and freelance projects.** Based in Mymensingh (UTC+6).
 
 ## What I'm building
 
