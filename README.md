@@ -35,7 +35,7 @@ I'm a backend engineer from Bangladesh, working at [Ayisha Soft](https://www.ayi
     <td width="50%" valign="top">
       <a href="https://kotha.softnove.com"><img src="kotha-cover.webp" alt="Kotha: say it, and it's written" width="100%"></a>
       <h3><a href="https://kotha.softnove.com">Kotha</a></h3>
-      <p>Free voice typing in 39 languages, as a Chrome extension and an app for Mac, Windows and Linux. In Bangla it keeps almost 4,000 English words in English. <a href="https://github.com/roniahamed/kotha-voice-to-text/releases">Downloaded 259 times from GitHub</a>, and the <a href="https://github.com/roniahamed/kotha-voice-to-text">code is on GitHub</a>.</p>
+      <p>Free voice typing in 39 languages, as a Chrome extension and an app for Mac, Windows and Linux. In Bangla it keeps almost 4,000 English words in English. <a href="https://github.com/roniahamed/kotha-voice-to-text/releases">Downloaded 261 times from GitHub</a>, and the <a href="https://github.com/roniahamed/kotha-voice-to-text">code is on GitHub</a>.</p>
       <p><sub>JavaScript · Chrome extension · Electron</sub></p>
     </td>
     <td width="50%" valign="top">
